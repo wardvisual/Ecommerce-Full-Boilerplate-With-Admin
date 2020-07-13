@@ -6,8 +6,8 @@
   "scripts": {
     "snyk": "snyk test",
     "jest": "jest  --detectOpenHandles",
-    "start:prod": "pm2-runtime start ecosystem.config.js --env production",
-    "start:dev": "nodemon server.js",
+    "start:prod": "node init && pm2-runtime start ecosystem.config.js --env production",
+    "start:dev": "node init && nodemon server.js",
     "lint": "eslint .",
     "test:ci": "jest --forceExit ",
     "coveralls": "jest --coverage --forceExit && cat ./coverage/lcov.info | coveralls"
@@ -41,7 +41,7 @@
     "passport-twitter": "^1.0.4",
     "pm2": "^3.2.9",
     "razorpay": "^2.0.4",
-    "stripe": "^6.36.0",
+    "stripe": "^8.69.0",
     "winston": "^3.2.1"
   },
   "devDependencies": {
