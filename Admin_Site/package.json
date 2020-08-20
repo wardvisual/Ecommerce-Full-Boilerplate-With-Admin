@@ -5,15 +5,15 @@
   "main": "index.js",
   "scripts": {
     "snyk": "snyk test",
-    "start:prod": "pm2-runtime start ecosystem.config.js --env production",
-    "start:dev": "nodemon server.js",
-    "lint" : "eslint ."
+    "start:prod": "node init && pm2-runtime start ecosystem.config.js --env production",
+    "start:dev": "node init && nodemon server.js",
+    "lint": "eslint ."
   },
   "keywords": [],
   "author": "",
   "license": "MIT",
   "dependencies": {
-    "bcrypt": "^3.0.3",
+    "bcrypt": "^5.0.0",
     "body-parser": "^1.18.3",
     "connect-flash": "^0.1.1",
     "cookie-parser": "^1.4.3",
@@ -41,6 +41,6 @@
     "jest": "^24.8.0",
     "supertest": "^4.0.2",
     "nodemon": "^1.19.0",
-    "eslint" : "^5.16.0"
+    "eslint": "^5.16.0"
   }
 }
