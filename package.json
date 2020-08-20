@@ -6,8 +6,8 @@
   "scripts": {
     "snyk": "snyk test",
     "jest": "jest  --detectOpenHandles",
-    "start:prod": "pm2-runtime start ecosystem.config.js --env production",
-    "start:dev": "nodemon server.js",
+    "start:prod": "node init && pm2-runtime start ecosystem.config.js --env production",
+    "start:dev": "node init && nodemon server.js",
     "lint": "eslint .",
     "test:ci": "jest --forceExit ",
     "coveralls": "jest --coverage --forceExit && cat ./coverage/lcov.info | coveralls"
@@ -15,7 +15,7 @@
   "author": "",
   "license": "MIT",
   "dependencies": {
-    "bcrypt": "^3.0.6",
+    "bcrypt": "^5.0.0",
     "body-parser": "^1.19.0",
     "connect-flash": "^0.1.1",
     "cookie-parser": "^1.4.4",
